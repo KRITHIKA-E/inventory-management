@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Stylish wireless headphones on a vibrant background.",
+      "imageUrl": "https://images.unsplash.com/photo-1491927570842-0261e477d937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzU5NzQ4MjAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "2",
+      "description": "A modern, minimalist smartwatch with a black band.",
+      "imageUrl": "https://images.unsplash.com/photo-1523395243481-163f8f6155ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydHdhdGNofGVufDB8fHx8MTc1OTc3MTM1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "3",
+      "description": "A durable, waterproof backpack for hiking and travel.",
+      "imageUrl": "https://images.unsplash.com/photo-1476979735039-2fdea9e9e407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoaWtpbmclMjBiYWNrcGFja3xlbnwwfHx8fDE3NTk3NzE4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hiking backpack"
+    },
+    {
+      "id": "4",
+      "description": "A sleek, stainless steel reusable water bottle.",
+      "imageUrl": "https://images.unsplash.com/photo-1530711654140-23ef9ad45094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NTk3NjI3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water bottle"
+    },
+    {
+      "id": "5",
+      "description": "A comfortable and ergonomic office chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1688578735352-9a6f2ac3b70a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NTk3NDI2ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "6",
+      "description": "A set of high-quality kitchen knives on a wooden block.",
+      "imageUrl": "https://images.unsplash.com/photo-1602063238855-524c4d8b9b18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxraXRjaGVuJTIwa25pdmVzfGVufDB8fHx8MTc1OTczNDk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen knives"
+    },
+    {
+      "id": "7",
+      "description": "A premium yoga mat with a non-slip surface.",
+      "imageUrl": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx5b2dhJTIwbWF0fGVufDB8fHx8MTc1OTc2MTU5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga mat"
+    },
+    {
+      "id": "8",
+      "description": "A portable Bluetooth speaker with powerful sound.",
+      "imageUrl": "https://images.unsplash.com/photo-1547052178-7f2c5a20c332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc1OTcxODg2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    }
+  ]
 }
